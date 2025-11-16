@@ -1,0 +1,55 @@
+<div>
+    @if(isGril) {
+    <p>This is a girl</p>
+    }
+</div>
+
+<div>
+    @if(!isGril) {
+    <p>This is a Boy</p>
+    }
+</div>
+
+@if (idDivVisible) {
+<div style="width: 200px;height: 30px;background-color: pink;">
+    <p>This is a if example</p>
+</div>}
+
+<button class="btn btn-sm btn-primary" (click)="onCLickMe()">Show Div</button>
+
+<hr class="pt-5">
+<div class="row">
+    <div class="col-md-4">
+        @if (isToggle) {
+                    <div  style="width: 200px;height: 30px;background-color: red;">
+           <p>Toggle example</p>
+        </div>
+        }
+    </div>
+    <div class="col-md-3">
+        <button class="btn btn-sm btn-primary" (click)="onToggle()">Toggle</button>
+    </div>
+</div>
+
+<hr class="pt-5">
+<div class="row">
+    <div class="col-md-5">
+        @if (isLoggedIn) {
+            <h4> Welcome {{userName}}!</h4>
+        } @else {
+            <p>Please log in to continue</p>
+         
+        }
+    </div>
+    <div class="col-md-5">
+      @if (role == 'admin') {
+        <p>Admin Role Granted.</p>
+      } @else if (role == 'user') {
+        <p>User role granted</p>
+      } @else if (role == 'devloper') { 
+        <p>Developer role granted</p>
+      } @else { 
+        <p>Don't know</p>
+      }
+    </div>
+</div>

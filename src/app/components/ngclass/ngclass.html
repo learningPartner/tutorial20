@@ -1,0 +1,25 @@
+<div class="row">
+    <div class="col-md-3">
+        <div class="pt-4" [ngClass]="'div jsd sdjhf jisdhf'">
+
+        </div>
+    </div>
+    <div class="col-md-3" [ngClass]="divColor">
+        <p>This is a ng class example</p>
+    </div>
+    <div class="col-md-3">
+        <button class="btn btn-sm btn-success" (click)="onClickButton('bg-success')">Green</button>&nbsp;
+        <button class="btn btn-sm btn-danger" (click)="onClickButton('bg-danger')">Danger</button>
+    </div>
+</div>
+<hr>
+<div class="row">
+    <div class="col-md-4">
+        <div class="bg-danger">
+         <h6 [ngClass]="isChecked ? 'textWhite' : 'textBlack' ">This is a example of ng class</h6>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <input type="checkbox" [(ngModel)]="isChecked">
+    </div>
+</div>

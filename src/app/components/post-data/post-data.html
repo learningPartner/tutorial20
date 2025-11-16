@@ -1,0 +1,16 @@
+<div class="row pt-5">
+    <div class="col-md-3">
+        <input type="text" class="form-control form-control-sm" placeholder="Enter user id" [(ngModel)]="userObj.userId">
+    </div>
+    <div class="col-md-3">
+        <input type="text" class="form-control form-control-sm" placeholder="Enter title" [(ngModel)]="userObj.title">
+    </div>
+    <div class="col-md-3">
+        <input type="text" class="form-control form-control-sm" placeholder="Enter Body"  [(ngModel)]="userObj.body">
+    </div>
+</div>
+<div class="row p-3">
+    <div class="col-md-12 text-center">
+        <button class="btn btn-sm btn-success" (click)="onSave()">Save</button>
+    </div>
+</div>

@@ -1,0 +1,52 @@
+<div class="row pt-4">
+    <div class="col-md-3">
+        <ol>
+    @for (item of nameArray; track $index) {
+        <li>{{item}}</li>
+    }
+</ol>
+    </div>
+    <div class="col-md-3">
+        <select class="form-select">
+            <option>Select name</option>
+            @for (item of nameArray; track $index) {
+                <option>{{item}}</option>
+            }
+        </select>
+    </div>
+</div>
+<div class="row pt-5">
+    <div class="col-md-8">
+        <table class="table table-striped">
+           <thead>
+            <th>Sr No</th>
+            <th>Name</th>
+            <th>Age</th>
+            <th>IsActive</th>
+           </thead>
+           <tbody>
+               @for (item of studentArray; track item.id; let i = $index, first=$first, last = $last) {
+            <tr>
+                <td>{{i + 1}}</td>
+                    <td>
+                        <!-- {{item.name}} ------{{first}} -->
+                        <span>
+                            @if (first) {
+                                <span style="color: red;">{{item.name}}</span>
+                            } @else {
+                                {{item.name}}
+                            }
+                        </span>
+                    </td>
+                    <td>{{item.age}}</td>
+                    <td>{{item.isActive}} --- {{last}}</td>
+            </tr>
+            }
+           </tbody>
+        </table>
+    </div>
+</div>
+<h2>ngClass Basic Example</h2>
+<p [ngClass]="isCheck ? 'bg-danger': 'bg-primary' ">This paragraph has a static class applied.</p>
+
+<input type="checkbox" [(ngModel)]="isCheck">
